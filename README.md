@@ -27,19 +27,19 @@ Windows follows later. macOS, iPhone and iPad are planned, with no date yet.
 **Fedora:** in a terminal, in the folder with the download:
 
 ```bash
-sudo dnf install ./octapse-*.rpm
+sudo dnf install ./Octapse-*.x86_64.rpm
 ```
 
 **Debian or Ubuntu:**
 
 ```bash
-sudo apt install ./octapse-*.deb
+sudo apt install ./Octapse_*_amd64.deb
 ```
 
 **AppImage:** make it runnable, then start it:
 
 ```bash
-chmod +x Octapse-*.AppImage
+chmod +x Octapse_*_amd64.AppImage && ./Octapse_*_amd64.AppImage
 ```
 
 **Android:** open the `.apk` on the phone or tablet. Android asks once whether the app you opened it with (for example the browser or the file manager) may install apps; allow it, then install. On first start, Octapse asks which folder holds your notes.
