@@ -2,7 +2,7 @@
 # which may join the downloadable example folders on the website.
 name: Folder idea
 description: Propose an example folder for your field, with a few notes.
-labels: ["folder idea"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:

@@ -1,7 +1,7 @@
 # Idea form: a wish or a suggestion for the app.
 name: Idea
 description: Suggest a change or something new for Octapse.
-labels: ["idea"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
