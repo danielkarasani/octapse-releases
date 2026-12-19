@@ -54,9 +54,12 @@ sha256sum --check --ignore-missing SHA256SUMS
 
 Each file you downloaded must say `OK`. If one says `FAILED`, delete it and download it again.
 
-## Problems and questions
+## Problems, ideas and questions
 
-Use the support page of the Octapse website. Please name your device, your system and the Octapse version.
+- **A bug or an idea:** open an [issue](../../issues/new/choose) and pick the form that fits: *Bug report*, *Idea* or *Folder idea*. The form asks for the version, device and system.
+- **Without a GitHub account, or a question:** use the [support page](https://octapse-site.octapse.workers.dev/support) of the Octapse website.
+
+Issues are public: never paste private notes, passwords or personal data.
 
 ## What Octapse never does
 
