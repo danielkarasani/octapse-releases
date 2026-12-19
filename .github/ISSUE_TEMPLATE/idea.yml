@@ -1,0 +1,38 @@
+# Idea form: a wish or a suggestion for the app.
+name: Idea
+description: Suggest a change or something new for Octapse.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the idea. The [roadmap](https://octapse-site.octapse.workers.dev/roadmap) shows what is already planned.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you want to do
+      description: Describe the task or the situation, not only the solution. For example, "I plan my week on the phone and want to move a task to tomorrow with one tap".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How it could work. A sketch or a screenshot is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How you do it today
+      description: A workaround in Octapse or another way you handle it now.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where you would use it
+      multiple: true
+      options:
+        - Android phone
+        - Android tablet
+        - Linux
+        - All of them

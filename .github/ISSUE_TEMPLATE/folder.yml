@@ -1,0 +1,40 @@
+# Folder idea form: an example folder for a field of work or life,
+# which may join the downloadable example folders on the website.
+name: Folder idea
+description: Propose an example folder for your field, with a few notes.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The website offers [example folders](https://octapse-site.octapse.workers.dev/#folders) that anyone can download and open in Octapse. Propose one for your field here.
+        Use made-up content only: nothing private, nothing copied from a book, course or another app.
+  - type: input
+    id: field
+    attributes:
+      label: Field or area
+      placeholder: "Choir rehearsals, thesis writing, bakery shop, garden planning"
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who would use it
+      description: One or two sentences on the person and what the folder helps them do.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: The notes
+      description: Two to four notes, each with its file name and its Markdown text. You can also attach a .zip of the folder.
+      render: markdown
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Permission
+      options:
+        - label: I wrote these notes myself, and Octapse may publish them on its website and change them.
+          required: true

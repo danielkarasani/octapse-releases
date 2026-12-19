@@ -1,0 +1,9 @@
+# Issue chooser for the public download repository.
+# Three forms (bug, idea, folder idea). Blank issues are off so every report
+# carries the version and device; people without a GitHub account use the
+# support page of the website instead.
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and e-mail
+    url: https://octapse-site.octapse.workers.dev/support
+    about: Help with installing or using Octapse, or write to the project without a GitHub account.
